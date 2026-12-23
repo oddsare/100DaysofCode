@@ -1,0 +1,5 @@
+{
+    "code-runner.executorMap": {
+        "sql": "python \"$workspaceRoot/.vscode/run_sql.py\" \"$fullFileName\""
+    }
+}

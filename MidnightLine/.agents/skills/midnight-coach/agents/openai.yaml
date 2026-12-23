@@ -1,0 +1,4 @@
+interface:
+  display_name: "Midnight Coding Coach"
+  short_description: "Practice Python and SQL with minimal hints"
+  default_prompt: "Use $midnight-coach to resume my coding practice from the last checkpoint."
